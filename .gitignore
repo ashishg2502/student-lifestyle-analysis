@@ -1,0 +1,7 @@
+final_upload_package/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.vscode/
+.env
